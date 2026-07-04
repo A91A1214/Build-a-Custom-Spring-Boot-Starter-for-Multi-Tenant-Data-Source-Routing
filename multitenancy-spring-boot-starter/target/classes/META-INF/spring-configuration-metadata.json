@@ -1,0 +1,23 @@
+{
+  "groups": [
+    {
+      "name": "multitenancy",
+      "type": "com.example.multitenancy.autoconfigure.MultiTenancyProperties",
+      "sourceType": "com.example.multitenancy.autoconfigure.MultiTenancyProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "multitenancy.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.example.multitenancy.autoconfigure.MultiTenancyProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "multitenancy.tenants",
+      "type": "java.util.List<com.example.multitenancy.autoconfigure.MultiTenancyProperties$TenantProperties>",
+      "sourceType": "com.example.multitenancy.autoconfigure.MultiTenancyProperties"
+    }
+  ],
+  "hints": []
+}

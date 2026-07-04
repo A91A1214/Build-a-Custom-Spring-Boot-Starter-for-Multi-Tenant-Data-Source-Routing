@@ -1,0 +1,5 @@
+com/example/demo/health/TenantDataSourcesHealthIndicator.class
+com/example/demo/DemoApplication.class
+com/example/demo/repository/UserRepository.class
+com/example/demo/entity/User.class
+com/example/demo/controller/UserController.class

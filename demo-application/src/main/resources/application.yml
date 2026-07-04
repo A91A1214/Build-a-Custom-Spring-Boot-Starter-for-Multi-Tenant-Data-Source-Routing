@@ -1,0 +1,32 @@
+multitenancy:
+  enabled: true
+  tenants:
+    - id: tenant1
+      url: ${SPRING_DATASOURCE_URL_BASE:jdbc:postgresql://localhost:5432/}tenant1_db
+      username: user
+      password: password
+    - id: tenant2
+      url: ${SPRING_DATASOURCE_URL_BASE:jdbc:postgresql://localhost:5432/}tenant2_db
+      username: user
+      password: password
+    - id: tenant3
+      url: ${SPRING_DATASOURCE_URL_BASE:jdbc:postgresql://localhost:5432/}tenant3_db
+      username: user
+      password: password
+
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: always

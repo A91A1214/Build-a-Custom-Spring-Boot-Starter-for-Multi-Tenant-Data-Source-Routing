@@ -1,0 +1,13 @@
+META-INF/spring-configuration-metadata.json
+com/example/multitenancy/autoconfigure/TenantSchemaInitializer.class
+com/example/multitenancy/autoconfigure/MultiTenancyAutoConfiguration$InterceptorConfiguration.class
+com/example/multitenancy/TenantAwareRoutingDataSource.class
+com/example/multitenancy/TenantInterceptor.class
+com/example/multitenancy/autoconfigure/MultiTenancyProperties.class
+com/example/multitenancy/exception/TenantExceptionHandler.class
+com/example/multitenancy/exception/TenantException.class
+com/example/multitenancy/autoconfigure/MultiTenancyAutoConfiguration.class
+com/example/multitenancy/exception/TenantHeaderMissingException.class
+com/example/multitenancy/TenantContext.class
+com/example/multitenancy/autoconfigure/MultiTenancyProperties$TenantProperties.class
+com/example/multitenancy/exception/TenantNotFoundException.class
